@@ -13,22 +13,22 @@ const Navbar = () => {
       <ul
         tabIndex={0}
         className=" menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-        <li><NavLink to="/"><a>Home</a></NavLink></li>
-      <li><NavLink to="/all-apps"><a>Apps</a></NavLink></li>
-      <li><a>Installation</a></li>
+        <li><NavLink to="/">Home</NavLink></li>
+      <li><NavLink to="/all-apps">Apps</NavLink></li>
+      <li>Installation</li>
       </ul>
     </div>
     <NavLink to="/"><div className='flex'>
         <img className='w-12' src={logo}></img>
-        <a className="btn btn-ghost text-xl bg-gradient-to-r from-purple-400 to-purple-600 bg-clip-text text-transparent">HERO.IO</a></div></NavLink>
+        <span className="btn btn-ghost text-xl bg-gradient-to-r from-purple-400 to-purple-600 bg-clip-text text-transparent">HERO.IO</span></div></NavLink>
 
     
   </div>
   <div className="navbar-center hidden lg:flex">
     <ul className="menu menu-horizontal px-1 ">
-      <li className='btn btn-link'><NavLink to="/"><a>Home</a></NavLink></li>
-      <li className='btn btn-link'><NavLink to="/all-apps"><a>Apps</a></NavLink></li>
-      <li className='btn btn-link'><a>Installation</a></li>
+      <li className='btn btn-link'><NavLink to="/">Home</NavLink></li>
+      <li className='btn btn-link'><NavLink to="/all-apps">Apps</NavLink></li>
+      <li className='btn btn-link'>Installation</li>
     </ul>
   </div>
   <div className="navbar-end">

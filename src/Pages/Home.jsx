@@ -6,12 +6,15 @@ import Application from '../Components/Application';
 
 
 
+
 const Home = () => {
     return (
         <>
           <Hero></Hero>
           <Banner></Banner>
           <Application></Application>
+        
+
         </>
     );
 };
