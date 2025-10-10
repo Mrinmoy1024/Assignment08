@@ -14,7 +14,12 @@ const AppNotFound = () => {
         <h1 className="text-3xl font-bold mb-2 text-gray-800">OOPS!! APP NOT FOUND</h1>
         <p className="text-gray-600 mb-6">The App you are requesting is not found on our system. please try another apps</p>
 
-        <button onClick={() => window.location.reload()} className="btn w-48 py-3 rounded-2xl bg-gradient-to-r from-purple-500 to-purple-700 text-white font-semibold hover:from-purple-600 hover:to-purple-800 transition">Go Back</button>
+        <NavLink
+          to="/all-apps"
+          className="btn w-48 py-3 rounded-2xl bg-gradient-to-r from-purple-500 to-purple-700 text-white font-semibold hover:from-purple-600 hover:to-purple-800 transition"
+        >
+          Go Back
+        </NavLink>
       </div>
     
     </div>
