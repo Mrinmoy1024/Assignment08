@@ -47,11 +47,7 @@ const Application = () => {
       </div>
 
       <div className="flex justify-center">
-        <Link to="/all-apps">
-          <button className="p-3 rounded-2xl bg-gradient-to-r from-purple-500 to-purple-700 text-white font-semibold hover:from-purple-600 hover:to-purple-800 transition">
-            Show All
-          </button>
-        </Link>
+        <Link to="/all-apps"><button className="p-3 rounded-2xl bg-gradient-to-r from-purple-500 to-purple-700 text-white font-semibold hover:from-purple-600 hover:to-purple-800 transition">Show All</button></Link>
       </div>
     </div>
   );
