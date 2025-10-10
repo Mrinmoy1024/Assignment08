@@ -22,7 +22,7 @@ export const router = createBrowserRouter([
     
   },
   {
-    path:"/all-apps" ,
+    path:"all-apps" ,
     element:<AllApps />,
   },
   {
